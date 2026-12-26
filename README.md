@@ -84,4 +84,4 @@ Inspired by [zsh-fast-alias-tips](https://github.com/sei40kr/zsh-fast-alias-tips
 
 ## 📝 License
 
-[MIT](https://github.com/Gazorby/fish-abbreviation-tips/blob/master/LICENSE)
+[MIT](LICENSE)
